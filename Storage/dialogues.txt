@@ -1,0 +1,9 @@
+Oh wait you are stuck somewhere, hmm what should you possibly do in this random situation ?? (Look around, Think, Do nothing) : 
+Hmm, you looked around and you found... nothing
+You thought this out and you think you should explore for an island
+You did not do anything and you starved to death!
+Now where should you go to find a island (East, West, North, South) : 
+You went east, And you saw water and water everywhere... So you gave up
+You went west, And you saw sharks everywhere and you accidently slipped and got eaten
+You went north, and You actually saw an island with food and water and someone's shelter?
+You went South, and you saw a tribe that shot you with arrows and you died 

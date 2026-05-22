@@ -1,0 +1,22 @@
+{
+  "Explorer": {
+    "health": 120,
+    "damage_power": 15,
+    "speed": 110
+  },
+  "Sheep": {
+    "health": 80,
+    "damage_power": 5,
+    "speed": 90
+  },
+  "Cow": {
+    "health": 150,
+    "damage_power": 25,
+    "speed": 60
+  },
+  "Survivalist": {
+    "health": 100,
+    "damage_power": 20,
+    "speed": 100
+  }
+}
